@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Jeu de données (public, volumineux : voir documentation/specs)
+donnée à utiliser/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+
+# Artefacts locaux
+mlruns/
+*.pkl
+*.joblib
